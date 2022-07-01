@@ -14,7 +14,7 @@
 - index on `session_token, unique: true`
 - `has_many orders`
 - `has_many licenses through order`
-- `has_many downloads`
+- `has_many order`
 
 ## `products`
 
@@ -25,12 +25,10 @@
 | `category`    | string    | not null                  |
 | `cost`            | integer   | not null                  |
 | `details`         | string    | not null                  |
-| `order_id`      | integer    | not null, indexed, foreign key    |
 | `license`         | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- `order_id` references `order` table
 - `has_many users through order`
 
 ## `orders`
@@ -41,4 +39,7 @@
 | `user_id`         | integer    | not null, indexed, foreign key               |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+- `belongs_to products`
+- `belongs_to users`
 
