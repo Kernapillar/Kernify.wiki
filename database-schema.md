@@ -12,8 +12,8 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `has_many cart_items`
-- `has_many licenses`
+- `has_many orders`
+- `has_many licenses through order`
 - `has_many downloads`
 
 ## `products`
@@ -21,9 +21,24 @@
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, indexed, primary key     |
-| `product_type`    | string    | not null                  |
+| `name`            | string    | not null                  |
+| `category`    | string    | not null                  |
 | `cost`            | integer   | not null                  |
 | `details`         | string    | not null                  |
+| `order_id`      | integer    | not null, indexed, foreign key    |
+| `license`         | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- `order_id` references `order` table
+- `has_many users through order`
+
+## `orders`
+| **column name**     | **data type** | **details** |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, indexed, primary key     |
+| `product_id`      | integer    | not null, indexed, foreign key                  |
+| `user_id`         | integer    | not null, indexed, foreign key               |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
