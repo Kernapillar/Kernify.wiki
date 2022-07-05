@@ -26,6 +26,8 @@
 | `cost`            | integer   | not null                  |
 | `details`         | string    | not null                  |
 | `license`         | string    | not null                  |
+| `audio_url`         | string    |  not null                 |
+| `picture_url`         | string    |     not null              |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
