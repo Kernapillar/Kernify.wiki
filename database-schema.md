@@ -58,12 +58,10 @@
 | `name`            | string    | not null, indexed   |
 | `bio`          | text    |                        |
 | `picture_url`     | string    |   not null                     |
-| `artist_id`      | integer    |  foreign key         |
-| `user_id`         | integer   | not null, foreign key   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 - index on `id, unique: true`
-- index on `title, unique: true`
+- index on `name, unique: true`
 - `has_many tracks through albums`
 - `has_many albums`
 - `has_many followers`
