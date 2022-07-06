@@ -19,10 +19,11 @@ Kernify is a clone of the Spotify website. Spotify is a popular music streaming 
 - receive a list of artists, songs or playlists based on search input
 - directly open artist page from search results
 - play songs from search results
-### 6. liked songs (7/21/22, 3 days) 
+### 6. Likes (7/21/22, 3 days) 
 - toggle liked on a song to have it marked as liked wherever it shows up
 - liked songs are added to the "liked songs" playlist 
 - songs can be un-liked to remove them from the playlist
+
 ### 7. Production README (7/22/22, 1 day)
 
 
