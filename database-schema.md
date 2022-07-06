@@ -33,7 +33,7 @@
 - `belongs_to user`
 
 
-## `Albums`
+## `albums`
 
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
@@ -50,7 +50,7 @@
 - `has_many songs`
 - `belongs_to artist`
 
-## `Artists`
+## `artists`
 
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
