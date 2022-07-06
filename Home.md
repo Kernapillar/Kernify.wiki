@@ -1,6 +1,6 @@
-Welcome to the unAbleton wiki!
+Welcome to the Kernify wiki!
 
-## unAbleton Design Docs 
+## Kernify Design Docs 
 + [MPV list](mvp-list)
 + [Database schema](database-schema)
 + [Sample State](sample-state)
