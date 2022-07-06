@@ -12,7 +12,7 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `has_many liked_songs`
+- `has_many liked_tracks`
 - `has_many followed_artists`
 - `has_many playlists`
 
@@ -29,7 +29,7 @@
 | `updated_at`      | datetime  | not null                  |
 - index on `id, unique: true`
 - index on `title, unique: true`
-- `has_many songs`
+- `has_many tracks`
 - `belongs_to user`
 
 
@@ -47,7 +47,7 @@
 - index on `id, unique: true`
 - index on `title, unique: true`
 - `belongs_to artist`
-- `has_many songs`
+- `has_many tracks`
 - `belongs_to artist`
 
 ## `artists`
@@ -64,13 +64,13 @@
 | `updated_at`      | datetime  | not null                  |
 - index on `id, unique: true`
 - index on `title, unique: true`
-- `has_many songs through albums`
+- `has_many tracks through albums`
 - `has_many albums`
 - `has_many followers`
 
 
 
-## `songs`
+## `tracks`
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, indexed, primary key     |
@@ -85,16 +85,30 @@
 - `belongs_to artist`
 - `has_many likes`
 
+## `playlist_items`
+| **column name**     | **data type** | **details** |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, indexed, primary key     |
+| `playlist_id`         | integer    | not null, foreign key              |
+| `track_id`         | integer    | not null, foreign key              |
+| `position`         | integer    | not null             |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- `belongs_to playlist`
+- `belongs_to track`
+- `has_many likes`
+
 ## `likes`
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, indexed, primary key     |
-| `song_id`      | integer    | not null, foreign key        |
+| `track_id`      | integer    | not null, foreign key        |
 | `user_id`         | integer    | not null, foreign key              |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- `belongs_to song`
+- `belongs_to track`
 - `belongs_to user`
 
 ## `follows`
