@@ -3,7 +3,7 @@
 ## HTML 
 + `GET /` - `StaticPagesController#root`
 
-## API Endpoints
+## API Endpoints(Backend)
 ### `users`
 + `POST /api/users` - sign up
 
@@ -19,8 +19,8 @@
 + `DELETE /api/playlists/:id` - removes a user's playlist
 
 ### `playlistItems`
-+ `POST /api/playlistItems` - adds a track to a playlist
-+ `DELETE /api/playlistItems` - removes a track from a playlist
++ `POST /api/playlist_items` - adds a track to a playlist
++ `DELETE /api/playlist_items` - removes a track from a playlist
 
 ### `artists`
 + `GET /api/artists` - returns all artists for search use
