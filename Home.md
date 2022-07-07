@@ -1,5 +1,7 @@
 Welcome to the Kernify wiki!
-[Kernify Live] (insert-link)
+
+
+[Kernify Live](kernify-live)
 ## Kernify Design Docs 
 + [MPV list](mvp-list)
 + [Database schema](database-schema)
