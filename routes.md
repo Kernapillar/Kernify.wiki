@@ -18,7 +18,7 @@
 + `PATCH /api/playlists/:id` - updates an existing playlist
 + `DELETE /api/playlists/:id` - removes a user's playlist
 
-### `playlistItems`
+### `playlist_items`
 + `POST /api/playlist_items` - adds a track to a playlist
 + `DELETE /api/playlist_items` - removes a track from a playlist
 
