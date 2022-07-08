@@ -74,6 +74,7 @@
 | `id`              | integer   | not null, indexed, primary key     |
 | `name`      | string    | not null, indexed               |
 | `audio_url`         | string    | not null              |
+| `duration`         | string    | not null              |
 | `album_id`         | integer    | not null, foreign key              |
 | `artist_id`         | integer    | not null, foreign key              |
 | `created_at`      | datetime  | not null                  |
