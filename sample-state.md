@@ -55,6 +55,7 @@
             id: 1,
             title: "Scar Tissue",  
             audioUrl: "{audio file url}",
+            audio
             albumId: 1
             artistId: 1
         },
