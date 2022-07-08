@@ -9,7 +9,6 @@
 | `updated_at`      | datetime  | not null                  |
 
 - index on `username, unique: true`
-- index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many liked_tracks`
 - `has_many followed_artists`
