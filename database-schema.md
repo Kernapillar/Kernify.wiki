@@ -46,7 +46,6 @@
 - index on `title, unique: true`
 - `belongs_to artist`
 - `has_many tracks`
-- `belongs_to artist`
 
 ## `artists`
 
