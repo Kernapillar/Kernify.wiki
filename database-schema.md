@@ -19,14 +19,14 @@
 | **column name**     | **data type** | **details** |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, indexed, primary key   |
-| `title`            | string    | not null, indexed   |
+| `name`            | string    | not null, indexed   |
 | `description`    | text    |                        |
 | `picture_url`     | string    |                        |
 | `user_id`            | integer   | not null, foreign key   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 - index on `id, unique: true`
-- index on `title, unique: true`
+- index on `name, unique: true`
 - `has_many tracks`
 - `belongs_to user`
 
