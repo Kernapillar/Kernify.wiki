@@ -87,7 +87,6 @@
 | `id`              | integer   | not null, indexed, primary key     |
 | `playlist_id`         | integer    | not null, foreign key              |
 | `track_id`         | integer    | not null, foreign key              |
-| `position`         | integer    | not null             |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
