@@ -1,7 +1,7 @@
 Welcome to the Kernify wiki!
 
 
-[Kernify Live](https://kernapillar.github.io/4-block-loop/)
+[Kernify Live](https://kernify.herokuapp.com/)
 ## Kernify Design Docs 
 + [MPV list](mvp-list)
 + [Database schema](database-schema)
